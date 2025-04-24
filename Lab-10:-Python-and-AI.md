@@ -75,7 +75,9 @@ alt=" Characteristic graph over time">
 <figcaption> <h6> Figure 3. The filtered station map (top) and filtered water characteristic map plotted over time bottom), which was developed during part 3 of this lab. </figcaption>  
 </figure>  
 </p>  
+
 Link to [app](https://cautious-yodel-5g6gwq5j94qhp6wr-8501.app.github.dev/)
+
 Link to created [repository](requirements.txt)
 ## Discussions
 
