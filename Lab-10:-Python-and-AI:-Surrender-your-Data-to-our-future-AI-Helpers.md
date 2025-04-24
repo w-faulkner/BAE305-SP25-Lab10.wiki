@@ -1,7 +1,7 @@
 # Lab 10 - Python and AI: Surrender your Data to our future AI Helpers
 ***
 ### By: Will Faulkner and Lauren Lanham
-### April 9, 2025
+### April 23, 2025
 ***
 ## Summary
 &nbsp;&nbsp;&nbsp;&nbsp; This lab explores the application of Python-based software for efficient data retrieval and analysis within a water quality database using Large Language Model (LLM) AI-driven methods. The pandas library is leveraged to process structured datasets, refine raw data, and generate visual representations of trends over time. Additionally, a web-based application is built using Streamlit, providing functionalities for database integration, contaminant selection, measurement range customization, and dynamic mapping of water quality stations. AI-assisted prompt engineering plays a critical role in optimizing code generation, ensuring accuracy and adaptability in data presentation. The project incorporates comprehensive documentation, detailing AI-generated prompts, repository structures, and the final application's online accessibility. By integrating advanced data science techniques with AI support, this lab demonstrates practical approaches for analyzing complex environmental datasets while enhancing usability through interactive and automated components. The process emphasizes refining computational efficiency, improving data visualization, and streamlining workflows for effective water quality monitoring.
