@@ -1,5 +1,25 @@
+## Summary
+This lab explores the application of Python-based software for efficient data retrieval and analysis within a water quality database using Large Language Model (LLM) AI-driven methods. The pandas library is leveraged to process structured datasets, refine raw data, and generate visual representations of trends over time. Additionally, a web-based application is built using Streamlit, providing functionalities for database integration, contaminant selection, measurement range customization, and dynamic mapping of water quality stations. AI-assisted prompt engineering plays a critical role in optimizing code generation, ensuring accuracy and adaptability in data presentation. The project incorporates comprehensive documentation, detailing AI-generated prompts, repository structures, and the final application's online accessibility. By integrating advanced data science techniques with AI support, this lab demonstrates practical approaches for analyzing complex environmental datasets while enhancing usability through interactive and automated components. The process emphasizes refining computational efficiency, improving data visualization, and streamlining workflows for effective water quality monitoring.
+
+## Materials 
+* Computer with internet access
+* station.csv Excel sheet
+* narrowresult.csv Excel sheet
+
+## Assembly Procedures
+There was no circuit assembly required for this lab. The entirety of this lab was online using Anaconda and an LLM AI.
+
+## Test Equipment
+* Computer
+* Python compiler
+* Preferred LLM AI
+
+## Test Procedure
+For the first part of this lab, you will need to download the station.csv from Canvas. Open the file and explore some of the data in the sheet to get an understanding of the data available in the sheet. Upload the data sheet to your cloud service if needed. Next, you need to opened your preferred LLM AI. You will ask AI questions to generate a Python code that can access the database, filters for names of water quality testing sites, and displays the location of the sites. You also need to remove any sites that are duplicates. Once you have compiled the code and fixed all of the errors, you can move on to the second part of the lab. For the second part of the lab, you will need the narrowresult.csv. Be sure to upload the file to the cloud service if needed. Again, open the excel sheet and glance over the data. Then, use your AI to create a Python code that accesses the database and filters for water quality characteristics based on your input. In the code, you need to generate a graph with the results. Make each station is different color on the graph and it is organized in chronological order. The X-axis should represent time, and the Y-axis should be the measured value from the data sheet. Lastly, ask your AI to modify the code to ask you for two characteristics at the same time. The last part of the lab will combine part one and part two by creating an app that will allow users to search for contaminants in the database. 
+
 ## Test Results
 For all LLM AI questions, ChatGPT-4o was used to generate the Python code.
+
 ### Part 1 – Map It
 |Goal| Prompt|
 |---|---|
@@ -7,6 +27,14 @@ For all LLM AI questions, ChatGPT-4o was used to generate the Python code.
 |Map the pinpoints at the location of each station| Now, can you generate a Python code that creates a map that pinpoints the location of every station in the database|
 |Make the map display in Python instead of a separate HTML. | create a Python code that will create the map. |
 | The map still appeared as an HTML link inside Python; however, I wanted to view the map in code space, so this prompt fixes that. | Adjust the code so that I can see the map in a Python code environment and not as HTML|
+<figure>  
+<p align="left">  
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab10/blob/main/L10P1.png"  
+alt=" Map of station locations">  
+<figcaption> <h6> Figure 1. The station map that was output from Anaconda after completing part 1 of the lab. </figcaption>  
+</figure>  
+</p>  
+
 ### Part 2 – What’s Normal
 |Goal| Prompt|
 |---|---|
@@ -15,6 +43,14 @@ For all LLM AI questions, ChatGPT-4o was used to generate the Python code.
 |Adjust the code to plot two characteristics at the same time| Now modify the code to ask for two characteristics|
 | Fix errors| I am getting this error: No artists with labels found to put in legend. Note that artists whose label start with an underscore are ignored when legend() is called with no argument. |
 | Wanted code adjusted to plot the characteristics in chronological order| Modify the code to plot them in chronological order|
+<figure>  
+<p align="left">  
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab10/blob/main/L10P2.png"  
+alt=" Graphs representing measured water characteristics over time">  
+<figcaption> <h6> Figure 2. The graphs that were output from Anaconda after completing part 2 of the lab. These graphs represent a measured water characteristic over time. </figcaption>  
+</figure>  
+</p>  
+
 ### Part 3 – Streamlit
 |Goal| Prompt|
 |---|---|
@@ -29,4 +65,27 @@ For all LLM AI questions, ChatGPT-4o was used to generate the Python code.
 | Trendline showing the entirety of values and was not just showing the values we wanted within our selected range. | Can you adjust the code to show only parts of the trendline that are within the selected value range? |
 | The trendline graph only displayed a trendline if multiple points were presented in a selected data set. I wanted to see all the stations, even if there was only one sample of data from that site. | Can you get the graph to plot if there is only one data point within the value range? |
 | Wanted to show a marker for all the data points on the graph. | Can you show the data points to the trendline? |
-| Wanted the map in the app to have the ability to hover over a location and dispkay what station that location dot was at. | Can you modify the code so that you can hover over a point on the map to show the station name? |
+| Wanted the map in the app to have the ability to hover over a location and display which station that location dot was at. | Can you modify the code so that you can hover over a point on the map to show the station name? |
+<figure>  
+<p align="left">  
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab10/blob/main/L10P3_1.png"  
+alt=" Station map">  
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab10/blob/main/L10P3_2.png"  
+alt=" Characteristic graph over time">  
+<figcaption> <h6> Figure 3. The filtered station map (top) and filtered water characteristic map plotted over time bottom), which was developed during part 3 of this lab. </figcaption>  
+</figure>  
+</p>  
+
+## Discussions
+
+### Part 1 – Map It
+During part one of this lab, we were first getting used to using Anaconda and using LLM AI technology to write code. The main benefit for us in this section was learning how LLM AI, specifically ChatGPT, responds to inputs. For example, when we asked for a map that pinpoints the location of every station in the station database, ChatGPT gave us an external HTML link for the map. While this was a map, we wanted a map to be displayed in our Anaconda code space. This taught us we may need to be more specific in the future parts of the lab to get what we want faster. Overall, this was simple code for Chat GPT to make for us, where no errors occurred in the code after running the first time. 
+
+### Part 2 – What’s Normal
+During part two of this lab, we wanted to work with a large dataset and extract specific information without a tremendous headache. Once again, we used ChatGPT for this. Creating the perfect interactive for this took a lot of thought and work to get exactly what we wanted. We originally presented the initial question in the lab manual to start our code. We then had to ask about errors that we encountered to quickly address issues. After sorting through initial issues, we asked to have the app ask for two characteristic things and plot the two characteristics. This also produced several errors once we modified our code, but using the power of AI, we were able to directly input the code into ChatGPT to resolve the issue. 
+
+### Part 3 – Streamlit
+The third portion of this lab was the most difficult and time-consuming portion of this lab. During this portion, we wanted to create a Streamlit app that allows users to upload both databases used in parts one and two to search for a contaminant. Once a contaminant was selected, we wanted to be able to define a range of values and a timeframe. We also wanted this selected contaminant to be displayed on a map that would display according to the filters we applied, like the range of values and timeframe. Additionally, we wanted to plot a trend over time of the contaminant in all the stations where the contaminant was measured. Creating this code required fixing a lot of errors and asking for additional features. As seen in the testing results section, there were several features this app needed to possess that we did not mention, that we had to ask to be input in our code. Overall, while this code was difficult to create, it was very beneficial to see how AI responded to the prompts we were inputting.
+
+## Conclusion
+In conclusion, this lab proved how beneficial AI technologies can be in a practical engineering world. During this lab, we worked through two databases that were full of gathered data from several months of research. Using AI and Python, we were able to clean up the data and display the data in a practical model that could be used by engineers for a variety of tasks. Without AI, sorting through and compiling all this data would have been nearly impossible or would have taken a tremendous amount of effort and time.
