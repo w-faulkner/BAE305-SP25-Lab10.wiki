@@ -78,7 +78,7 @@ alt=" Characteristic graph over time">
 
 Link to [app](https://cautious-yodel-5g6gwq5j94qhp6wr-8501.app.github.dev/)
 
-Link to created [repository](requirements.txt)
+Link to created [repository](https://github.com/w-faulkner/BAE305-SP25-Lab10/blob/main/requirements.txt)
 ## Discussions
 
 ### Part 1 – Map It
